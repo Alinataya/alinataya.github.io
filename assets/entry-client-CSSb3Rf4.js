@@ -1,0 +1,1 @@
+const e=document.querySelector(".stickybar"),r=document.getElementById("top"),n=t=>{t?(e.setAttribute("data-shown",""),e.removeAttribute("inert")):(e.removeAttribute("data-shown"),e.setAttribute("inert",""))};e&&r&&"IntersectionObserver"in window?new IntersectionObserver(([t])=>n(!t.isIntersecting)).observe(r):e&&n(!0);

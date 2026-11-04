@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alinataya.github.io/sitemap.xml
